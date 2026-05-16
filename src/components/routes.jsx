@@ -2,7 +2,8 @@ import { Component } from "react";
 import Ejemplo from "../pages/ejemplo";
 import Home from "../pages/home";
 import Layout from "./Layout";
-import Valeryhernandez from "../pages/valeryhernandez";
+import sharik from "../pages/sharik";
+import Sharik from "../pages/sharik";
 
 export const childrenRouterList = [
     {
@@ -16,8 +17,8 @@ export const childrenRouterList = [
         text: "Ejemplo"
     },
     {
-        path: "Valery" ,
-        Component: Valeryhernandez ,
-        text: "Valery HM"
+        path: "Sharik" ,
+        Component: Sharik,
+        text: "SharikP"
     }
 ]
